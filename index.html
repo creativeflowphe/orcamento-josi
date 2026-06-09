@@ -1,0 +1,1599 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Proposta Comercial - Sistema de Captação + Plano Estratégico de Vendas Digital</title>
+    <meta
+      name="description"
+      content="Proposta Comercial da Creative Flow para landing page, mini admin de leads, e-mail automático e plano estratégico de vendas digital."
+    />
+    <style>
+      :root {
+        --paper: #ffffff;
+        --bg: #f5f7fa;
+        --surface: #ffffff;
+        --surface-soft: #f8fafc;
+        --ink: #0a0a0a;
+        --text: #1f2937;
+        --muted: #64748b;
+        --line: #e2e8f0;
+        --line-strong: #cbd5e1;
+        --brand: #00a8a9;
+        --brand-icon: #12c2e9;
+        --brand-soft: #e7fbfb;
+        --sample: #d95c79;
+        --sample-soft: #fff1f3;
+        --success: #11845b;
+        --warning: #b45f06;
+        --danger: #c02636;
+        --shadow: 0 18px 45px rgba(15, 23, 42, 0.1);
+        --radius: 8px;
+        --max: 1120px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at top left, rgba(18, 194, 233, 0.13), transparent 28rem),
+          linear-gradient(180deg, #ffffff 0%, var(--bg) 46%, #eef3f8 100%);
+        color: var(--text);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        line-height: 1.55;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .page {
+        width: min(var(--max), calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(16px);
+      }
+
+      .topbar-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        width: min(var(--max), calc(100% - 40px));
+        margin: 0 auto;
+        padding: 16px 0;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        min-width: 0;
+      }
+
+      .brand-mark {
+        width: 42px;
+        height: 42px;
+        flex: 0 0 auto;
+      }
+
+      .brand-name {
+        color: var(--ink);
+        font-size: 22px;
+        font-weight: 800;
+        letter-spacing: -0.05em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+
+      .brand-name span {
+        color: var(--brand);
+      }
+
+      .top-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .print-button {
+        border: 1px solid var(--line-strong);
+        border-radius: 999px;
+        padding: 10px 16px;
+        background: var(--ink);
+        color: #fff;
+        cursor: pointer;
+        font: inherit;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .print-button:hover {
+        background: #111827;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 36px;
+        align-items: center;
+        padding: 54px 0 30px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        border: 1px solid rgba(0, 168, 169, 0.24);
+        border-radius: 999px;
+        padding: 8px 12px;
+        background: var(--brand-soft);
+        color: #057f80;
+        font-size: 12px;
+        font-weight: 850;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: var(--brand);
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 760px;
+        margin: 22px 0 20px;
+        color: var(--ink);
+        font-size: clamp(42px, 7vw, 76px);
+        line-height: 0.98;
+        letter-spacing: -0.045em;
+      }
+
+      .hero-copy {
+        max-width: 690px;
+        margin-bottom: 26px;
+        color: var(--muted);
+        font-size: 18px;
+      }
+
+      .hero-meta {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .metric {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 18px;
+        background: rgba(255, 255, 255, 0.82);
+      }
+
+      .metric strong {
+        display: block;
+        margin-bottom: 3px;
+        color: var(--ink);
+        font-size: 25px;
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+      }
+
+      .metric span {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 750;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+      }
+
+      .proposal-summary {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--surface);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+
+      .summary-head {
+        border-bottom: 1px solid var(--line);
+        padding: 22px;
+        background: var(--surface-soft);
+      }
+
+      .summary-head strong {
+        display: block;
+        color: var(--ink);
+        font-size: 18px;
+      }
+
+      .summary-head span {
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .summary-row {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        gap: 16px;
+        padding: 18px 22px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .summary-row:last-child {
+        border-bottom: 0;
+      }
+
+      .summary-row span {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .summary-row strong {
+        color: var(--ink);
+        font-size: 15px;
+      }
+
+      .section {
+        margin: 26px 0;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--surface);
+        box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06);
+        overflow: hidden;
+      }
+
+      .section-header {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 20px;
+        border-bottom: 1px solid var(--line);
+        padding: 26px 28px 22px;
+        background: var(--surface-soft);
+      }
+
+      .kicker {
+        margin-bottom: 7px;
+        color: var(--brand);
+        font-size: 12px;
+        font-weight: 850;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .section h2 {
+        margin-bottom: 0;
+        color: var(--ink);
+        font-size: clamp(25px, 3vw, 36px);
+        line-height: 1.1;
+        letter-spacing: -0.035em;
+      }
+
+      .section-body {
+        padding: 28px;
+      }
+
+      .section-body > p {
+        color: var(--text);
+        font-size: 16px;
+      }
+
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        width: max-content;
+        max-width: 100%;
+        border: 1px solid rgba(0, 168, 169, 0.24);
+        border-radius: 999px;
+        padding: 8px 12px;
+        background: var(--brand-soft);
+        color: #057f80;
+        font-size: 11px;
+        font-weight: 850;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 20px;
+        background: #fff;
+      }
+
+      .card h3 {
+        margin-bottom: 12px;
+        color: var(--ink);
+        font-size: 18px;
+        letter-spacing: -0.02em;
+      }
+
+      .card p {
+        color: var(--muted);
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--text);
+      }
+
+      li {
+        margin: 7px 0;
+        padding-left: 3px;
+      }
+
+      li::marker {
+        color: var(--brand);
+      }
+
+      .note {
+        margin-top: 16px;
+        border: 1px solid rgba(0, 168, 169, 0.2);
+        border-left: 4px solid var(--brand);
+        border-radius: var(--radius);
+        padding: 15px 17px;
+        background: var(--brand-soft);
+        color: #155e63;
+      }
+
+      .visual-board {
+        display: grid;
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 18px;
+        align-items: stretch;
+      }
+
+      .mock-card {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 18px;
+        background: #fff;
+      }
+
+      .mock-label {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 12px;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .image-gallery {
+        display: grid;
+        grid-template-columns: minmax(0, 1.28fr) minmax(320px, 0.72fr);
+        gap: 18px;
+        align-items: start;
+      }
+
+      .image-stack {
+        display: grid;
+        gap: 18px;
+      }
+
+      .real-image-card {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 16px;
+        background: #fff;
+        box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+      }
+
+      .real-image-card.featured {
+        padding: 18px;
+      }
+
+      .real-image-frame {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        border: 1px solid #edf1f6;
+        border-radius: var(--radius);
+        background: #fbfdff;
+      }
+
+      .real-image-frame img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 650px;
+        object-fit: contain;
+      }
+
+      .real-image-card.compact .real-image-frame img {
+        max-height: 440px;
+      }
+
+      .real-image-caption {
+        margin: 12px 2px 0;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .browser-mock {
+        overflow: hidden;
+        border: 1px solid #d9dee7;
+        border-radius: 14px;
+        background: #fff;
+        box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1);
+      }
+
+      .browser-bar {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        height: 34px;
+        border-bottom: 1px solid #e5e7eb;
+        padding: 0 12px;
+        background: #f1f5f9;
+      }
+
+      .dot {
+        width: 9px;
+        height: 9px;
+        border-radius: 999px;
+        background: #cbd5e1;
+      }
+
+      .url {
+        margin-left: 8px;
+        border-radius: 999px;
+        padding: 5px 11px;
+        background: #fff;
+        color: var(--muted);
+        font-size: 11px;
+      }
+
+      .landing-preview {
+        display: grid;
+        grid-template-columns: 1.02fr 0.98fr;
+        min-height: 310px;
+        background: linear-gradient(90deg, #fff 0%, #fff7f8 100%);
+      }
+
+      .landing-left {
+        padding: 34px 32px;
+      }
+
+      .sample-brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 24px;
+        color: var(--ink);
+        font-family: Georgia, serif;
+        font-size: 26px;
+      }
+
+      .sample-leaf {
+        width: 34px;
+        height: 34px;
+        color: var(--sample);
+      }
+
+      .landing-title {
+        margin-bottom: 14px;
+        color: #202936;
+        font-family: Georgia, serif;
+        font-size: clamp(34px, 5vw, 54px);
+        line-height: 0.96;
+        letter-spacing: -0.03em;
+      }
+
+      .landing-sub {
+        max-width: 380px;
+        color: #6b7280;
+        font-size: 17px;
+      }
+
+      .lead-form {
+        display: grid;
+        gap: 9px;
+        max-width: 360px;
+        margin-top: 20px;
+      }
+
+      .input-line {
+        border: 1px solid #d9dee7;
+        border-radius: 8px;
+        padding: 11px 14px;
+        background: rgba(255, 255, 255, 0.88);
+        color: #808895;
+        font-size: 14px;
+      }
+
+      .sample-button {
+        border-radius: 9px;
+        padding: 13px;
+        background: var(--sample);
+        color: #fff;
+        text-align: center;
+        font-weight: 800;
+      }
+
+      .landing-product {
+        position: relative;
+        min-height: 310px;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 60% 38%, #ffe1e6 0, #ffe1e6 34%, transparent 35%),
+          var(--sample-soft);
+      }
+
+      .face-shape {
+        position: absolute;
+        right: 28px;
+        top: 34px;
+        width: 150px;
+        height: 170px;
+        border-radius: 48% 52% 46% 54%;
+        background: #f6c8bd;
+        opacity: 0.78;
+      }
+
+      .product-row {
+        position: absolute;
+        right: 34px;
+        bottom: 26px;
+        display: flex;
+        align-items: flex-end;
+        gap: 12px;
+      }
+
+      .product {
+        border: 1px solid rgba(178, 80, 92, 0.22);
+        background: linear-gradient(180deg, #ffd3d8, #e9949f);
+        box-shadow: 0 12px 18px rgba(166, 55, 76, 0.12);
+      }
+
+      .product.tall {
+        width: 48px;
+        height: 128px;
+        border-radius: 10px;
+      }
+
+      .product.mid {
+        width: 72px;
+        height: 106px;
+        border-radius: 13px 13px 10px 10px;
+      }
+
+      .product.short {
+        width: 92px;
+        height: 58px;
+        border-radius: 13px;
+      }
+
+      .petal {
+        position: absolute;
+        border-radius: 90% 0 90% 0;
+        background: rgba(217, 92, 121, 0.17);
+      }
+
+      .petal.one {
+        width: 74px;
+        height: 24px;
+        right: 174px;
+        bottom: 142px;
+        transform: rotate(38deg);
+      }
+
+      .petal.two {
+        width: 86px;
+        height: 28px;
+        right: 92px;
+        top: 54px;
+        transform: rotate(-64deg);
+      }
+
+      .petal.three {
+        width: 64px;
+        height: 22px;
+        right: 210px;
+        top: 84px;
+        transform: rotate(-28deg);
+      }
+
+      .side-previews {
+        display: grid;
+        gap: 18px;
+      }
+
+      .tablet-frame {
+        border: 9px solid #131820;
+        border-radius: 24px;
+        padding: 14px;
+        background: #10151d;
+        box-shadow: 0 14px 30px rgba(15, 23, 42, 0.16);
+      }
+
+      .admin-screen {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        min-height: 210px;
+        overflow: hidden;
+        border-radius: 13px;
+        background: #fff;
+      }
+
+      .admin-side {
+        padding: 20px 14px;
+        background: #16202a;
+        color: #fff;
+      }
+
+      .admin-side .sample-brand {
+        margin-bottom: 24px;
+        color: #fff;
+        font-size: 17px;
+      }
+
+      .nav-line {
+        margin: 12px 0;
+        border-radius: 7px;
+        padding: 8px 10px;
+        color: #d9e1e8;
+        font-size: 12px;
+      }
+
+      .nav-line.active {
+        background: rgba(217, 92, 121, 0.28);
+      }
+
+      .admin-main {
+        padding: 22px;
+      }
+
+      .admin-title-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 16px;
+      }
+
+      .admin-main h3 {
+        margin: 0;
+        color: #202936;
+        font-family: Georgia, serif;
+        font-size: 28px;
+      }
+
+      .admin-button {
+        border-radius: 8px;
+        padding: 8px 12px;
+        background: var(--sample);
+        color: #fff;
+        font-size: 12px;
+      }
+
+      .lead-table {
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .lead-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr 0.8fr;
+        gap: 8px;
+        border-bottom: 1px solid #eef2f7;
+        padding: 9px 11px;
+        color: #334155;
+        font-size: 11px;
+      }
+
+      .lead-row.header {
+        background: #f8fafc;
+        color: #111827;
+        font-weight: 800;
+      }
+
+      .lead-row:last-child {
+        border-bottom: 0;
+      }
+
+      .status {
+        width: max-content;
+        border-radius: 999px;
+        padding: 3px 8px;
+        font-weight: 750;
+      }
+
+      .status.new {
+        background: #e8f3ff;
+        color: #1d5f9f;
+      }
+
+      .status.ok {
+        background: #e6f7ee;
+        color: var(--success);
+      }
+
+      .status.warn {
+        background: #fff3e4;
+        color: var(--warning);
+      }
+
+      .phone-wrap {
+        display: flex;
+        justify-content: center;
+      }
+
+      .phone {
+        width: min(260px, 100%);
+        border: 10px solid #171717;
+        border-radius: 34px;
+        padding: 12px;
+        background: #111;
+        box-shadow: 0 16px 30px rgba(15, 23, 42, 0.16);
+      }
+
+      .phone-screen {
+        position: relative;
+        min-height: 410px;
+        overflow: hidden;
+        border-radius: 23px;
+        padding: 34px 18px;
+        background: linear-gradient(180deg, #fff7f8, #fff);
+        text-align: center;
+      }
+
+      .notch {
+        position: absolute;
+        top: 10px;
+        left: 50%;
+        width: 72px;
+        height: 18px;
+        border-radius: 999px;
+        background: #111;
+        transform: translateX(-50%);
+      }
+
+      .check {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 78px;
+        height: 78px;
+        margin: 76px auto 22px;
+        border-radius: 999px;
+        background: var(--sample);
+        color: #fff;
+        font-size: 42px;
+        font-weight: 800;
+      }
+
+      .phone-screen h3 {
+        color: #202936;
+        font-family: Georgia, serif;
+        font-size: 36px;
+      }
+
+      .phone-screen p {
+        color: #6b7280;
+        font-size: 18px;
+      }
+
+      .pricing {
+        display: grid;
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 16px;
+      }
+
+      .price-card {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 24px;
+        background: #fff;
+      }
+
+      .price-label {
+        margin-bottom: 8px;
+        color: var(--brand);
+        font-size: 12px;
+        font-weight: 850;
+        letter-spacing: 0.11em;
+        text-transform: uppercase;
+      }
+
+      .price {
+        display: block;
+        margin: 2px 0 10px;
+        color: var(--ink);
+        font-size: clamp(42px, 6vw, 66px);
+        font-weight: 900;
+        line-height: 1;
+        letter-spacing: -0.055em;
+      }
+
+      .price small {
+        color: var(--muted);
+        font-size: 17px;
+        font-weight: 750;
+        letter-spacing: -0.02em;
+      }
+
+      .maintenance-grid,
+      .payment-grid,
+      .timeline {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .option {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 18px;
+        background: #fff;
+      }
+
+      .option span {
+        display: block;
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .option strong {
+        display: block;
+        margin: 5px 0;
+        color: var(--ink);
+        font-size: 25px;
+        letter-spacing: -0.035em;
+      }
+
+      .timeline .option strong {
+        font-size: 18px;
+      }
+
+      .footer {
+        width: min(var(--max), calc(100% - 40px));
+        margin: 30px auto 46px;
+        border-top: 1px solid var(--line);
+        padding-top: 22px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 20px;
+        align-items: end;
+      }
+
+      .footer strong {
+        color: var(--ink);
+      }
+
+      .signature {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+
+      .signature-line {
+        margin-top: 48px;
+        border-top: 1px solid var(--line-strong);
+        padding-top: 12px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .signature-line strong {
+        color: var(--ink);
+      }
+
+      @media (max-width: 920px) {
+        .hero,
+        .visual-board,
+        .image-gallery,
+        .pricing,
+        .grid-2,
+        .signature {
+          grid-template-columns: 1fr;
+        }
+
+        .grid-3,
+        .hero-meta,
+        .maintenance-grid,
+        .payment-grid,
+        .timeline {
+          grid-template-columns: 1fr;
+        }
+
+        .landing-preview {
+          grid-template-columns: 1fr;
+        }
+
+        .landing-product {
+          min-height: 240px;
+        }
+
+        .section-header {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .topbar-inner {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 11mm;
+        }
+
+        * {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+
+        body {
+          background: #fff !important;
+          font-size: 11.4px;
+        }
+
+        .no-print {
+          display: none !important;
+        }
+
+        .topbar {
+          position: static;
+        }
+
+        .page,
+        .topbar-inner,
+        .footer {
+          width: 100%;
+        }
+
+        .hero {
+          padding-top: 24px;
+        }
+
+        h1 {
+          font-size: 48px;
+        }
+
+        .section {
+          break-inside: avoid;
+          margin: 16px 0;
+          box-shadow: none;
+        }
+
+        .visual-board,
+        .image-gallery,
+        .pricing {
+          grid-template-columns: 1fr;
+        }
+
+        .landing-preview {
+          min-height: 250px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+      <defs>
+        <filter id="goo" width="300%" height="300%" x="-100%" y="-100%">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="blur"></feGaussianBlur>
+          <feColorMatrix
+            in="blur"
+            mode="matrix"
+            values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"
+            result="goo"
+          ></feColorMatrix>
+          <feComposite in="SourceGraphic" in2="goo" operator="atop"></feComposite>
+        </filter>
+      </defs>
+    </svg>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="https://creativeflow.com.br/" target="_blank" rel="noreferrer">
+          <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
+            <g fill="#12C2E9">
+              <g filter="url(#goo)">
+                <circle cx="45" cy="30" r="13"></circle>
+                <circle cx="45" cy="70" r="13"></circle>
+                <line x1="45" y1="30" x2="45" y2="70" stroke="#12C2E9" stroke-width="8" stroke-linecap="round"></line>
+              </g>
+              <circle cx="18" cy="50" r="8.5"></circle>
+              <circle cx="45" cy="96" r="8.5"></circle>
+              <circle cx="45" cy="113" r="3.5"></circle>
+            </g>
+            <g fill="#12C2E9">
+              <g filter="url(#goo)">
+                <circle cx="75" cy="50" r="13"></circle>
+                <circle cx="75" cy="90" r="13"></circle>
+                <line x1="75" y1="50" x2="75" y2="90" stroke="#12C2E9" stroke-width="8" stroke-linecap="round"></line>
+              </g>
+              <circle cx="102" cy="70" r="8.5"></circle>
+              <circle cx="75" cy="24" r="8.5"></circle>
+              <circle cx="75" cy="7" r="3.5"></circle>
+            </g>
+          </svg>
+          <div class="brand-name">CREATIVE<span>FLOW</span></div>
+        </a>
+        <div class="top-actions">
+          <span>Proposta Comercial</span>
+          <span>08/06/2026</span>
+          <button class="print-button no-print" onclick="window.print()">Gerar PDF</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Sistema de Captação + Estratégia</div>
+          <h1>Implantação de Sistema de Captação + Plano Estratégico de Vendas Digital</h1>
+          <p class="hero-copy">
+            Landing page, mini painel administrativo, banco de leads, e-mail automático e plano estratégico para a
+            Josi captar contatos, organizar atendimentos e executar suas campanhas com segurança.
+          </p>
+          <div class="hero-meta">
+            <div class="metric">
+              <strong>Captação</strong>
+              <span>Landing page otimizada</span>
+            </div>
+            <div class="metric">
+              <strong>Controle</strong>
+              <span>Admin de leads</span>
+            </div>
+            <div class="metric">
+              <strong>30 dias</strong>
+              <span>Prazo estimado</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="proposal-summary">
+          <div class="summary-head">
+            <strong>Resumo da proposta</strong>
+            <span>Creative Flow Tecnologia LTDA</span>
+          </div>
+          <div class="summary-row">
+            <span>Cliente</span>
+            <strong>Josi</strong>
+          </div>
+          <div class="summary-row">
+            <span>Sistema</span>
+            <strong>Página de captura, painel de leads, pixel, e-mail automático e acompanhamento dos contatos.</strong>
+          </div>
+          <div class="summary-row">
+            <span>Estratégia</span>
+            <strong>Plano de vendas para a cliente executar anúncios, TikTok orgânico e acompanhamento inicial.</strong>
+          </div>
+          <div class="summary-row">
+            <span>Prazo</span>
+            <strong>Entrega estimada em até 30 dias corridos após aprovação e envio dos materiais.</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Visão Geral</div>
+            <h2>Sistema de captação com painel administrativo e plano estratégico separado.</h2>
+          </div>
+          <span class="tag">Sistema + Estratégia</span>
+        </div>
+        <div class="section-body">
+          <p>
+            Será desenvolvido um sistema com página de captura, formulário, página de obrigado, painel administrativo
+            para gerenciar leads, registro dos contatos, status de atendimento, observações internas, botão de WhatsApp,
+            Pixel Meta, links de rastreamento e e-mail automático de confirmação para o lead.
+          </p>
+          <p>
+            Separadamente, será entregue um plano estratégico de vendas digital para orientar a execução dos anúncios,
+            os conteúdos orgânicos no TikTok, os testes iniciais e as métricas que a cliente deve acompanhar.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Benefícios Práticos</div>
+            <h2>O que a entrega ajuda a organizar.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="grid-3">
+            <article class="card">
+              <h3>Menos leads perdidos</h3>
+              <p>
+                O contato não fica dependente apenas de uma conversa iniciada no WhatsApp. Os dados ficam salvos no
+                painel para acompanhamento e recuperação.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Campanhas com direção</h3>
+              <p>
+                A cliente recebe um plano para saber o que anunciar, para quem anunciar, quais criativos testar e quais
+                métricas acompanhar.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Lista própria de clientes</h3>
+              <p>
+                Os leads captados formam uma base que pode ser usada depois para relacionamento, e-mail marketing e
+                novas ações comerciais.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Prévia Visual</div>
+            <h2>Uma amostra clara da experiência que será entregue.</h2>
+          </div>
+          <span class="tag">Imagens de referência</span>
+        </div>
+        <div class="section-body">
+          <div class="image-gallery">
+            <article class="real-image-card featured">
+              <div class="mock-label">
+                <span>Landing page de captura</span>
+                <span>Desktop</span>
+              </div>
+              <div class="real-image-frame">
+                <img src="assets/preview-landing-desktop.png" alt="Prévia da landing page de captura em desktop" />
+              </div>
+              <p class="real-image-caption">
+                Página de captura com oferta, formulário, CTA e visual pensado para transformar visitantes em contatos.
+              </p>
+            </article>
+
+            <div class="image-stack">
+              <article class="real-image-card compact">
+                <div class="mock-label">
+                  <span>Mini admin</span>
+                  <span>Tablet</span>
+                </div>
+                <div class="real-image-frame">
+                  <img src="assets/preview-admin-tablet.png" alt="Prévia do mini admin de leads em tablet" />
+                </div>
+                <p class="real-image-caption">
+                  Painel simples para visualizar leads, acompanhar status e agilizar o atendimento via WhatsApp.
+                </p>
+              </article>
+
+              <article class="real-image-card compact">
+                <div class="mock-label">
+                  <span>Página de obrigado</span>
+                  <span>Mobile</span>
+                </div>
+                <div class="real-image-frame">
+                  <img src="assets/preview-thankyou-mobile.png" alt="Prévia da página de obrigado em celular" />
+                </div>
+                <p class="real-image-caption">
+                  Confirmação mobile para reforçar confiança após o cadastro e orientar o próximo passo.
+                </p>
+              </article>
+
+            </div>
+          </div>
+          <div class="note">
+            As imagens são referências visuais para a cliente entender o nível da entrega. O design final será
+            ajustado com base no produto, fotos, oferta e identidade visual aprovados.
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Escopo da Implantação</div>
+            <h2>O que será construído.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="grid-2">
+            <article class="card">
+              <h3>1. Landing page de captura</h3>
+              <ul>
+                <li>Desenvolvimento de landing page profissional e responsiva.</li>
+                <li>Estrutura visual focada em conversão.</li>
+                <li>Copy base orientada para apresentação da oferta.</li>
+                <li>Formulário de captação de leads.</li>
+                <li>Captura de nome, WhatsApp, e-mail e informações relevantes.</li>
+                <li>Integração com WhatsApp.</li>
+                <li>Página de obrigado após envio do formulário.</li>
+                <li>Instalação do Pixel Meta.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>2. Mini admin de leads</h3>
+              <ul>
+                <li>Painel administrativo exclusivo para a cliente.</li>
+                <li>Login de acesso ao painel.</li>
+                <li>Listagem dos leads captados.</li>
+                <li>Visualização dos dados de cada contato.</li>
+                <li>Botão de contato direto via WhatsApp.</li>
+                <li>Status: novo, em atendimento, convertido e perdido.</li>
+                <li>Campo para observações internas.</li>
+                <li>Registro de data e horário do cadastro.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>3. Banco e infraestrutura</h3>
+              <ul>
+                <li>Landing page desenvolvida em React/Next, com melhor aderência para SEO e performance.</li>
+                <li>Admin desenvolvido separadamente em React/Vite, isolado da página pública.</li>
+                <li>Separação entre site público e painel administrativo para melhorar segurança e organização.</li>
+                <li>Banco de dados para armazenamento dos leads captados.</li>
+                <li>Login administrativo para acesso restrito ao painel.</li>
+                <li>Serviços de segurança, SSL e configuração técnica do domínio.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>4. E-mail e comunicação</h3>
+              <ul>
+                <li>Configuração de e-mail em nome da cliente.</li>
+                <li>Autenticação do domínio com SPF, DKIM e DMARC.</li>
+                <li>Integração com Brevo ou plataforma equivalente.</li>
+                <li>E-mail automático de agradecimento para o lead.</li>
+                <li>Mensagem com CTA para WhatsApp e próximos passos.</li>
+                <li>Leads salvos para uso posterior em campanhas.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="note">
+            O envio de e-mails será configurado inicialmente dentro dos limites gratuitos da plataforma escolhida.
+            Caso o volume ultrapasse o plano gratuito, eventuais custos externos serão de responsabilidade da cliente.
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Plano Estratégico</div>
+            <h2>Estratégia para a própria cliente executar.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <p>
+            A Creative Flow não fará a gestão diária dos anúncios neste pacote. A entrega será o plano de ação: o que
+            vender, como comunicar, para quem anunciar, quais conteúdos publicar e como acompanhar os primeiros
+            resultados.
+          </p>
+          <div class="grid-2">
+            <article class="card">
+              <h3>Tráfego pago</h3>
+              <ul>
+                <li>Definição de público-alvo.</li>
+                <li>Estrutura recomendada de campanha no Meta Ads.</li>
+                <li>Sugestão de objetivo de campanha.</li>
+                <li>Direcionamento de segmentação.</li>
+                <li>Sugestão de orçamento inicial.</li>
+                <li>Roteiro de testes A/B.</li>
+                <li>Textos base para anúncios.</li>
+                <li>Ideias de criativos.</li>
+                <li>Indicadores que devem ser acompanhados.</li>
+                <li>Checklist de otimização semanal.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>TikTok orgânico</h3>
+              <ul>
+                <li>Definição de pilares de conteúdo.</li>
+                <li>Ideias de vídeos curtos.</li>
+                <li>Roteiros iniciais para conteúdo.</li>
+                <li>Sugestão de frequência de publicação.</li>
+                <li>CTAs para landing page ou WhatsApp.</li>
+                <li>Temas para atração, prova, autoridade e conversão.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Inclusões e Limites</div>
+            <h2>Escopo claro para manter a entrega objetiva.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="grid-2">
+            <article class="card">
+              <h3>Está incluso</h3>
+              <ul>
+                <li>Landing page de captura.</li>
+                <li>Página de obrigado.</li>
+                <li>Formulário de leads.</li>
+                <li>Mini admin para gerenciamento dos contatos.</li>
+                <li>Banco de dados de leads.</li>
+                <li>Login administrativo.</li>
+                <li>Pixel Meta instalado.</li>
+                <li>Integração com WhatsApp.</li>
+                <li>Configuração de domínio e SSL.</li>
+                <li>Configuração de e-mail em nome da cliente.</li>
+                <li>E-mail automático de agradecimento ao lead.</li>
+                <li>Plano estratégico de vendas.</li>
+                <li>Estratégia para Meta Ads e TikTok.</li>
+                <li>Testes finais e publicação.</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Não está incluso</h3>
+              <ul>
+                <li>Gestão diária de anúncios.</li>
+                <li>Verba de tráfego pago.</li>
+                <li>Criação contínua de criativos.</li>
+                <li>Postagens em redes sociais.</li>
+                <li>Atendimento dos leads.</li>
+                <li>Garantia de vendas ou faturamento.</li>
+                <li>Contratação de domínio, caso a cliente ainda não possua.</li>
+                <li>Custos externos que ultrapassem planos gratuitos.</li>
+                <li>Alterações estruturais fora do escopo aprovado.</li>
+                <li>Novos módulos não descritos nesta proposta.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Investimento</div>
+            <h2>Implantação completa + manutenção da estrutura.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="pricing">
+            <article class="price-card">
+              <div class="price-label">Implantação completa</div>
+              <span class="price">R$ 3.500<small>,00</small></span>
+              <p>
+                Inclui a construção da landing page, mini admin, banco de leads, configurações técnicas, e-mail
+                automático e plano estratégico de vendas digital.
+              </p>
+            </article>
+            <article class="price-card">
+              <div class="price-label">Manutenção, hospedagem e suporte</div>
+              <span class="price">R$ 97<small>,00/mês</small></span>
+              <p>
+                Inclui hospedagem gerenciada, banco de leads, serviços de segurança, suporte técnico básico,
+                monitoramento e manutenção operacional da captação.
+              </p>
+            </article>
+          </div>
+
+          <div class="maintenance-grid" style="margin-top:16px">
+            <div class="option">
+              <span>Mensal</span>
+              <strong>R$ 97</strong>
+              <p>Pagamento recorrente mensal.</p>
+            </div>
+            <div class="option">
+              <span>Semestral</span>
+              <strong>R$ 500</strong>
+              <p>6 meses de manutenção.</p>
+            </div>
+            <div class="option">
+              <span>Anual</span>
+              <strong>R$ 1.000</strong>
+              <p>12 meses de manutenção.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Pagamento</div>
+            <h2>Formas de pagamento da implantação.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="payment-grid">
+            <div class="option">
+              <span>Pix em 2x</span>
+              <strong>R$ 1.750 + R$ 1.750</strong>
+              <p>50% na aprovação do projeto e 50% na entrega/publicação.</p>
+            </div>
+            <div class="option">
+              <span>Cartão</span>
+              <strong>Até 3x via Asaas</strong>
+              <p>Taxas da plataforma incluídas no valor final da cobrança.</p>
+            </div>
+            <div class="option">
+              <span>Estendido</span>
+              <strong>Sob análise</strong>
+              <p>Parcelamento acima de 3x pode ser avaliado caso a caso.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Prazo</div>
+            <h2>Entrega em até 30 dias corridos.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="timeline">
+            <div class="option">
+              <span>Etapa 1</span>
+              <strong>Aprovação</strong>
+              <p>Confirmação da proposta e pagamento inicial.</p>
+            </div>
+            <div class="option">
+              <span>Etapa 2</span>
+              <strong>Materiais</strong>
+              <p>Envio de informações, acessos, marca e conteúdo da oferta.</p>
+            </div>
+            <div class="option">
+              <span>Etapa 3</span>
+              <strong>Publicação</strong>
+              <p>Testes finais, publicação e entrega do plano estratégico.</p>
+            </div>
+          </div>
+          <div class="note">
+            O prazo poderá ser ajustado caso haja atraso no envio de materiais, acessos, aprovações ou informações
+            necessárias por parte da cliente.
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Resultado Esperado</div>
+            <h2>O que a cliente terá ao final.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <div class="grid-3">
+            <article class="card">
+              <h3>Captação ativa</h3>
+              <p>Uma página profissional para captar interessados, com formulário, WhatsApp, pixel e página de obrigado.</p>
+            </article>
+            <article class="card">
+              <h3>Controle comercial</h3>
+              <p>Um painel para acompanhar todos os leads, organizar contatos, alterar status e registrar observações.</p>
+            </article>
+            <article class="card">
+              <h3>Direção de venda</h3>
+              <p>Um plano para executar Meta Ads e conteúdo orgânico no TikTok com mais clareza e menos improviso.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <div>
+            <div class="kicker">Validade</div>
+            <h2>Proposta válida por 7 dias corridos.</h2>
+          </div>
+        </div>
+        <div class="section-body">
+          <p>
+            Esta proposta é válida por 7 dias corridos a partir da data de emissão. Após esse período, valores,
+            condições e prazos poderão ser revisados.
+          </p>
+          <div class="signature">
+            <div class="signature-line">
+              <strong>Creative Flow Tecnologia LTDA</strong><br />
+              Proponente
+            </div>
+            <div class="signature-line">
+              <strong>Josi</strong><br />
+              Cliente
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <strong>CREATIVE FLOW TECNOLOGIA LTDA</strong><br />
+          CNPJ: 65.986.666/0001-06<br />
+          Site: <a href="https://creativeflow.com.br/" target="_blank" rel="noreferrer">creativeflow.com.br</a>
+        </div>
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
+            <g fill="#12C2E9">
+              <g filter="url(#goo)">
+                <circle cx="45" cy="30" r="13"></circle>
+                <circle cx="45" cy="70" r="13"></circle>
+                <line x1="45" y1="30" x2="45" y2="70" stroke="#12C2E9" stroke-width="8" stroke-linecap="round"></line>
+              </g>
+              <circle cx="18" cy="50" r="8.5"></circle>
+              <circle cx="45" cy="96" r="8.5"></circle>
+              <circle cx="45" cy="113" r="3.5"></circle>
+            </g>
+            <g fill="#12C2E9">
+              <g filter="url(#goo)">
+                <circle cx="75" cy="50" r="13"></circle>
+                <circle cx="75" cy="90" r="13"></circle>
+                <line x1="75" y1="50" x2="75" y2="90" stroke="#12C2E9" stroke-width="8" stroke-linecap="round"></line>
+              </g>
+              <circle cx="102" cy="70" r="8.5"></circle>
+              <circle cx="75" cy="24" r="8.5"></circle>
+              <circle cx="75" cy="7" r="3.5"></circle>
+            </g>
+          </svg>
+          <div class="brand-name">CREATIVE<span>FLOW</span></div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
